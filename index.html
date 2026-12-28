@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hope Foundation - Non-Profit Website</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Hope Foundation</h1>
+        <p>Helping People, Building a Better Future</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h2>Welcome to Hope Foundation</h2>
+
+        <p>
+            We work together to support communities
+            and create positive change.
+        </p>
+
+        <button class="btn" onclick="donate()">
+            Donate Now
+        </button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+
+        <p>
+            Hope Foundation is a non-profit organization
+            dedicated to helping people through education,
+            healthcare and community support.
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Education</h3>
+                <p>
+                    Providing educational support and
+                    learning opportunities for children.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Healthcare</h3>
+                <p>
+                    Supporting healthcare programs for
+                    needy communities.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Food Support</h3>
+                <p>
+                    Providing food and basic necessities
+                    to people in need.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form onsubmit="submitForm(event)">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Enter your message"
+                required
+            ></textarea>
+
+            <button class="btn" type="submit">
+                Submit
+            </button>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Hope Foundation | Non-Profit Organization
+        </p>
+    </footer>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
